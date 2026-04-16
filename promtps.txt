@@ -1,0 +1,6 @@
+1. Version Inicial (promtp)
+Una empresa telefonica necesita presentar el nuevo prototipo de un modelo de celular Honor Lite.
+En lo cual necesito una pagina web para presentar este producto, con su nombre,
+una breve descripción que sea atractiva al publico, llevar una estructura basica que sea tecnologica
+y la presentación del producto (Que ventajas tiene, capacidad, la calidad de la camara y otras cosas que sean llamativas),
+ en lo cual quiero que solo sea la parte html sin diseño aún, sin redundancia y sin codigo repetitivo.
